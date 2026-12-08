@@ -10,11 +10,27 @@ const THEATRES = [
 
 const MOVIES = [
   {
+    id: "the-odyssey", title: "The Odyssey", year: 2026,
+    director: "Christopher Nolan", runtime: 173, country: "United Kingdom, United States", lang: "English",
+    tags: ["70mm", "Adventure", "Action"],
+    why: "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that s…",
+    poster: "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg", art: ["#2b3a2f", "#e0b34d"],
+    rating: 4.33, ratingCount: 5000186,
+    screenings: [
+      { theatre: "revue", dates: ["2027-03-05"], time: "21:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1052412~fc639be0-110c-4035-a588-842aceff5ef6&" },
+      { theatre: "revue", dates: ["2027-03-06"], time: "12:00", format: "", url: "https://revuecinema.ca/films/revue-event-the-odyssey-presented-on-70mm/" },
+      { theatre: "revue", dates: ["2027-03-07"], time: "15:45", format: "", url: "https://revuecinema.ca/films/revue-event-the-odyssey-presented-on-70mm/" },
+      { theatre: "revue", dates: ["2027-03-08"], time: "21:00", format: "", url: "https://revuecinema.ca/films/revue-event-the-odyssey-presented-on-70mm/" },
+      { theatre: "revue", dates: ["2027-03-09"], time: "21:00", format: "", url: "https://revuecinema.ca/films/revue-event-the-odyssey-presented-on-70mm/" },
+      { theatre: "revue", dates: ["2027-03-11"], time: "21:30", format: "", url: "https://revuecinema.ca/films/revue-event-the-odyssey-presented-on-70mm/" },
+    ],
+  },
+  {
     id: "fatherland", title: "Fatherland", year: 2026,
     director: "Paweł Pawlikowski", runtime: 82, country: "Poland, Germany", lang: "German, English",
     tags: ["Drama", "History"],
     why: "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-    poster: "https://image.tmdb.org/t/p/w500/e3W8lQoCwORK8H8bYKaDe5pW9Xy.jpg", art: ["#2b3a2f", "#e0b34d"],
+    poster: "https://image.tmdb.org/t/p/w500/e3W8lQoCwORK8H8bYKaDe5pW9Xy.jpg", art: ["#3a2b2b", "#c94f4f"],
     rating: 3.66, ratingCount: 73029,
     screenings: [
       { theatre: "revue", dates: ["2027-01-15"], time: "16:15", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051997~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -28,7 +44,7 @@ const MOVIES = [
     director: "Gil Junger", runtime: 97, country: "United States", lang: "English, French",
     tags: ["Comedy", "Romance", "Drama"],
     why: "After discovering his high school crush can't date until her brash older sister does, a lovesick teen enlists a bad-boy classmate to woo her.",
-    poster: "https://image.tmdb.org/t/p/w500/ujERk3aKABXU3NDXOAxEQYTHe9A.jpg", art: ["#3a2b2b", "#c94f4f"],
+    poster: "https://image.tmdb.org/t/p/w500/ujERk3aKABXU3NDXOAxEQYTHe9A.jpg", art: ["#1f2a44", "#f0f0f0"],
     rating: null, ratingCount: null,
     screenings: [
       { theatre: "revue", dates: ["2027-01-28"], time: "18:45", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051932~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -39,7 +55,7 @@ const MOVIES = [
     director: "Javier Ambrossi, Javier Calvo", runtime: 155, country: "Spain, France", lang: "Spanish, English",
     tags: ["Drama", "War"],
     why: "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-    poster: "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg", art: ["#1f2a44", "#f0f0f0"],
+    poster: "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg", art: ["#3a2440", "#4dd6c4"],
     rating: 4.41, ratingCount: 188750,
     screenings: [
       { theatre: "revue", dates: ["2027-01-22"], time: "18:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051877~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -49,8 +65,6 @@ const MOVIES = [
       { theatre: "revue", dates: ["2027-01-28"], time: "15:00", format: "", url: "https://revuecinema.ca/films/la-bola-negra-presented-on-35mm/" },
       { theatre: "paradise", dates: ["2026-12-27"], time: "14:30", format: "", url: "https://paradiseonbloor.com/purchase/756619/" },
       { theatre: "paradise", dates: ["2026-12-29"], time: "17:00", format: "", url: "https://paradiseonbloor.com/purchase/756646/" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "12:35", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=14734562&aud=1&ptime=12:35&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "15:35", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=14734562&aud=9&ptime=15:35&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "18:35", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=14734562&aud=1&ptime=18:35&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "21:20", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=14734562&aud=9&ptime=21:20&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-09"], time: "12:35", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=14734562&aud=1&ptime=12:35&ptype=G" },
@@ -68,7 +82,7 @@ const MOVIES = [
     director: "Chris Carter", runtime: 104, country: "United States, Canada", lang: "English",
     tags: ["Mystery", "Science Fiction", "Thriller"],
     why: "Mulder and Scully are called back to duty by the FBI when a former priest claims to be receiving psychic visions pertaining to a kidnapped agent.",
-    poster: "https://image.tmdb.org/t/p/w500/3zQMhutUMJP6lK49x7i2YfsOHL9.jpg", art: ["#3a2440", "#4dd6c4"],
+    poster: "https://image.tmdb.org/t/p/w500/3zQMhutUMJP6lK49x7i2YfsOHL9.jpg", art: ["#123a3a", "#7fd4e0"],
     rating: 2.89, ratingCount: 36253,
     screenings: [
       { theatre: "revue", dates: ["2027-02-22"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051765~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -79,7 +93,7 @@ const MOVIES = [
     director: "Simon Ennis, Brad Abrahams", runtime: 89, country: "Canada", lang: "English",
     tags: ["Documentary"],
     why: "False flags. Forbidden archeology. Chemtrails. Nefarious extraterrestrials. Fake pandemics. Through the intertwined stories of truth-seekers, influencers, and ex-believers, the film explores what draws people into the…",
-    poster: "https://image.tmdb.org/t/p/w500/nILsfgN9MHcob5mnOA7ViMKsLFO.jpg", art: ["#123a3a", "#7fd4e0"],
+    poster: "https://image.tmdb.org/t/p/w500/nILsfgN9MHcob5mnOA7ViMKsLFO.jpg", art: ["#2a3550", "#e88b6a"],
     rating: null, ratingCount: null,
     screenings: [
       { theatre: "revue", dates: ["2027-01-15"], time: "18:45", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051661~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -90,7 +104,7 @@ const MOVIES = [
     director: "Alexander Mackendrick", runtime: 97, country: "United States", lang: "English",
     tags: ["Drama", "Crime"],
     why: "New York City newspaper writer J.J. Hunsecker holds considerable sway over public opinion with his Broadway column, but one thing that he can't control is his younger sister, Susan, who is in a relationship with aspir…",
-    poster: "https://image.tmdb.org/t/p/w500/akzvV8JasNrgEl5iAP9K6zPHGJe.jpg", art: ["#2a3550", "#e88b6a"],
+    poster: "https://image.tmdb.org/t/p/w500/akzvV8JasNrgEl5iAP9K6zPHGJe.jpg", art: ["#40183a", "#f24d94"],
     rating: 4.24, ratingCount: 76455,
     screenings: [
       { theatre: "revue", dates: ["2027-03-11"], time: "18:45", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051646~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -101,7 +115,7 @@ const MOVIES = [
     director: "Todd Haynes", runtime: 107, country: "United States", lang: "English",
     tags: ["Drama", "Romance"],
     why: "In 1950s Connecticut, a housewife's life is upended by a marital crisis and mounting racial tensions in society.",
-    poster: "https://image.tmdb.org/t/p/w500/9gQuvFDRPLx39smUvyafm36tp0d.jpg", art: ["#40183a", "#f24d94"],
+    poster: "https://image.tmdb.org/t/p/w500/9gQuvFDRPLx39smUvyafm36tp0d.jpg", art: ["#24303a", "#9ab0c4"],
     rating: 3.84, ratingCount: 56876,
     screenings: [
       { theatre: "revue", dates: ["2027-02-11"], time: "18:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051644~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -112,7 +126,7 @@ const MOVIES = [
     director: "Cameron Crowe", runtime: 136, country: "United States, Spain", lang: "English, Spanish",
     tags: ["Mystery", "Romance", "Science Fiction"],
     why: "David Aames has it all: wealth, good looks and gorgeous women on his arm. But just as he begins falling for the warmhearted Sofia, his face is horribly disfigured in a car accident. That's just the beginning of his tr…",
-    poster: "https://image.tmdb.org/t/p/w500/cAh2pCiNPftsY3aSqJuIOde7uWr.jpg", art: ["#24303a", "#9ab0c4"],
+    poster: "https://image.tmdb.org/t/p/w500/cAh2pCiNPftsY3aSqJuIOde7uWr.jpg", art: ["#3a3218", "#d9c06a"],
     rating: 3.58, ratingCount: 440136,
     screenings: [
       { theatre: "revue", dates: ["2027-03-31"], time: "18:15", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051504~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -123,7 +137,7 @@ const MOVIES = [
     director: "Patricia Rozema", runtime: 81, country: "Canada", lang: "English",
     tags: ["Comedy", "Drama"],
     why: "Scatterbrained Polly gets a job as a secretary in Gabrielle's art gallery. Polly aspires to be a professional photographer, and idolizes Gabrielle for her artistic ability. When Gabrielle rekindles an old romantic rel…",
-    poster: "https://image.tmdb.org/t/p/w500/ms97uqYfxGVyT3X2J9KT08h1LFi.jpg", art: ["#3a3218", "#d9c06a"],
+    poster: "https://image.tmdb.org/t/p/w500/ms97uqYfxGVyT3X2J9KT08h1LFi.jpg", art: ["#101b2a", "#e0562a"],
     rating: 3.58, ratingCount: 7159,
     screenings: [
       { theatre: "revue", dates: ["2027-03-30"], time: "19:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051500~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -134,7 +148,7 @@ const MOVIES = [
     director: "Federico Fellini", runtime: 139, country: "Italy, France", lang: "German, English",
     tags: ["Drama"],
     why: "Guido Anselmi, a film director, finds himself creatively barren at the peak of his career. Urged by his doctors to rest, Anselmi heads for a luxurious resort, but a sorry group gathers—his producer, staff, actors, wif…",
-    poster: "https://image.tmdb.org/t/p/w500/23VIf7zNxAgaXwIlvzd3IvOd9sY.jpg", art: ["#101b2a", "#e0562a"],
+    poster: "https://image.tmdb.org/t/p/w500/23VIf7zNxAgaXwIlvzd3IvOd9sY.jpg", art: ["#3a2a1a", "#f0a83c"],
     rating: null, ratingCount: null,
     screenings: [
       { theatre: "revue", dates: ["2027-03-29"], time: "18:15", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051502~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -145,7 +159,7 @@ const MOVIES = [
     director: "William Friedkin", runtime: 116, country: "United States", lang: "Arabic, English",
     tags: ["35mm", "Crime", "Thriller"],
     why: "When his longtime partner on the force is killed, reckless U.S. Secret Service agent Richard Chance vows revenge, setting out to nab dangerous counterfeit artist Eric Masters.",
-    poster: "https://image.tmdb.org/t/p/w500/2iW3pSihBIhXjnBQmUJ0mAiZbB5.jpg", art: ["#3a2a1a", "#f0a83c"],
+    poster: "https://image.tmdb.org/t/p/w500/2iW3pSihBIhXjnBQmUJ0mAiZbB5.jpg", art: ["#2a3324", "#d4b26a"],
     rating: 4.0, ratingCount: 138469,
     screenings: [
       { theatre: "revue", dates: ["2027-02-19"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051489~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -156,7 +170,7 @@ const MOVIES = [
     director: "Peter Bogdanovich", runtime: 115, country: "United States", lang: "English",
     tags: ["Drama"],
     why: "Jack Flowers is an American hustler trying to make his fortune in 1970s Singapore in small time pimping. His dreams of building a fortune by running a brothel himself and returning to the States is materialized when h…",
-    poster: "https://image.tmdb.org/t/p/w500/kWrjxCM9fxzw1hdk4gXLWO8tqtD.jpg", art: ["#2a3324", "#d4b26a"],
+    poster: "https://image.tmdb.org/t/p/w500/kWrjxCM9fxzw1hdk4gXLWO8tqtD.jpg", art: ["#2b3a2f", "#e0b34d"],
     rating: 3.81, ratingCount: 7008,
     screenings: [
       { theatre: "revue", dates: ["2027-04-23"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051495~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -167,7 +181,7 @@ const MOVIES = [
     director: "Jim Jarmusch", runtime: 106, country: "Japan, United States", lang: "English, Italian",
     tags: ["Comedy"],
     why: "In Memphis, Tennessee, over the course of a single night, the Arcade Hotel, run by an eccentric night clerk and a clueless bellboy, is visited by a young Japanese couple traveling in search of the roots of rock; an It…",
-    poster: "https://image.tmdb.org/t/p/w500/f11xq7dBGhz9UDc3dabldAGeXVH.jpg", art: ["#2b3a2f", "#e0b34d"],
+    poster: "https://image.tmdb.org/t/p/w500/f11xq7dBGhz9UDc3dabldAGeXVH.jpg", art: ["#3a2b2b", "#c94f4f"],
     rating: 3.97, ratingCount: 84108,
     screenings: [
       { theatre: "revue", dates: ["2027-03-19"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051492~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -178,7 +192,7 @@ const MOVIES = [
     director: "Wim Wenders", runtime: 177, country: "Germany", lang: "English, German",
     tags: ["Drama"],
     why: "Itinerant projection-equipment repairman Bruno Winter and depressed hitchhiker Robert Lander - a doctor who has just been through a break-up with his wife and a half-hearted suicide attempt - travel along the Western …",
-    poster: "https://image.tmdb.org/t/p/w500/wKSQ0pTOXYzDWaEXvJEXlhgj2PY.jpg", art: ["#3a2b2b", "#c94f4f"],
+    poster: "https://image.tmdb.org/t/p/w500/wKSQ0pTOXYzDWaEXvJEXlhgj2PY.jpg", art: ["#1f2a44", "#f0f0f0"],
     rating: 3.99, ratingCount: 13935,
     screenings: [
       { theatre: "revue", dates: ["2027-01-30"], time: "18:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1051487~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -189,7 +203,7 @@ const MOVIES = [
     director: "Jonathan Frakes", runtime: 111, country: "United States", lang: "English",
     tags: ["4K", "Restoration", "Science Fiction"],
     why: "The Borg, a relentless race of cyborgs, are on a direct course for Earth. Violating orders to stay away from the battle, Captain Picard and the crew of the newly-commissioned USS Enterprise E pursue the Borg back in t…",
-    poster: "https://image.tmdb.org/t/p/w500/kYsoZC7BWVYOs2B7P1l6yck7hEG.jpg", art: ["#1f2a44", "#f0f0f0"],
+    poster: "https://image.tmdb.org/t/p/w500/kYsoZC7BWVYOs2B7P1l6yck7hEG.jpg", art: ["#3a2440", "#4dd6c4"],
     rating: 3.7, ratingCount: 67086,
     screenings: [
       { theatre: "revue", dates: ["2027-01-23"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1050741~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -200,7 +214,7 @@ const MOVIES = [
     director: "Daniel Scheinert, Daniel Kwan", runtime: 140, country: "United States", lang: "Cantonese, Chinese",
     tags: ["Action", "Adventure", "Science Fiction"],
     why: "An aging Chinese immigrant is swept up in an insane adventure, where she alone can save what's important to her by connecting with the lives she could have led in other universes.",
-    poster: "https://image.tmdb.org/t/p/w500/u68AjlvlutfEIcpmbYpKcdi09ut.jpg", art: ["#3a2440", "#4dd6c4"],
+    poster: "https://image.tmdb.org/t/p/w500/u68AjlvlutfEIcpmbYpKcdi09ut.jpg", art: ["#123a3a", "#7fd4e0"],
     rating: 4.23, ratingCount: 4259732,
     screenings: [
       { theatre: "revue", dates: ["2027-02-10"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1050743~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -211,7 +225,7 @@ const MOVIES = [
     director: "Christopher Nolan", runtime: 148, country: "United Kingdom, United States", lang: "English, French",
     tags: ["35mm", "Action", "Science Fiction"],
     why: "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the impl…",
-    poster: "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg", art: ["#123a3a", "#7fd4e0"],
+    poster: "https://image.tmdb.org/t/p/w500/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg", art: ["#2a3550", "#e88b6a"],
     rating: 4.24, ratingCount: 4656888,
     screenings: [
       { theatre: "revue", dates: ["2027-03-27"], time: "18:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1050529~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -223,7 +237,7 @@ const MOVIES = [
     director: "Jordan Firstman", runtime: 122, country: "United States", lang: "English",
     tags: ["Comedy", "Drama"],
     why: "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-    poster: "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg", art: ["#2a3550", "#e88b6a"],
+    poster: "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg", art: ["#40183a", "#f24d94"],
     rating: 4.44, ratingCount: 190155,
     screenings: [
       { theatre: "revue", dates: ["2027-01-01"], time: "13:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1050637~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -232,7 +246,6 @@ const MOVIES = [
       { theatre: "revue", dates: ["2027-01-05"], time: "21:30", format: "", url: "https://revuecinema.ca/films/club-kid-presented-on-35mm/" },
       { theatre: "revue", dates: ["2027-01-06"], time: "18:30", format: "", url: "https://revuecinema.ca/films/club-kid-presented-on-35mm/" },
       { theatre: "revue", dates: ["2027-01-07"], time: "21:30", format: "", url: "https://revuecinema.ca/films/club-kid-presented-on-35mm/" },
-      { theatre: "fox", dates: ["2026-12-07"], time: "18:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668991~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
       { theatre: "fox", dates: ["2026-12-08"], time: "15:30", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668992~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
       { theatre: "fox", dates: ["2026-12-09"], time: "15:30", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668994~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
       { theatre: "fox", dates: ["2026-12-10"], time: "16:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668996~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -244,7 +257,7 @@ const MOVIES = [
     director: "Claudio Fragasso", runtime: 95, country: "Italy", lang: "English",
     tags: ["Horror", "Fantasy"],
     why: "When young Joshua learns that he will be going on vacation with his family to a small town called Nilbog, he protests adamantly. He is warned by the spirit of his deceased grandfather that goblins populate the town. H…",
-    poster: "https://image.tmdb.org/t/p/w500/eFth6zw4PEInzr2Y64mYVN1zbBi.jpg", art: ["#40183a", "#f24d94"],
+    poster: "https://image.tmdb.org/t/p/w500/eFth6zw4PEInzr2Y64mYVN1zbBi.jpg", art: ["#24303a", "#9ab0c4"],
     rating: 2.34, ratingCount: 51897,
     screenings: [
       { theatre: "revue", dates: ["2027-01-19"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=854486~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -255,7 +268,7 @@ const MOVIES = [
     director: "Hirokazu Kore-eda", runtime: 120, country: "Japan", lang: "Japanese",
     tags: ["Drama", "Crime", "Thriller"],
     why: "In the outskirts of Tokyo, a poor but close-knit group living on the fringes of society survives through shoplifting and odd jobs. When Osamu and his son take in a neglected young girl, their already fragile existence…",
-    poster: "https://image.tmdb.org/t/p/w500/4nfRUOv3LX5zLn98WS1WqVBk9E9.jpg", art: ["#24303a", "#9ab0c4"],
+    poster: "https://image.tmdb.org/t/p/w500/4nfRUOv3LX5zLn98WS1WqVBk9E9.jpg", art: ["#3a3218", "#d9c06a"],
     rating: 4.31, ratingCount: 324536,
     screenings: [
       { theatre: "revue", dates: ["2027-01-03"], time: "19:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1049926~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -266,7 +279,7 @@ const MOVIES = [
     director: "Terence Young", runtime: 130, country: "United Kingdom", lang: "English, French",
     tags: ["4K", "Restoration", "Adventure"],
     why: "A criminal organization has obtained two nuclear bombs and are asking for a 100 million pound ransom in the form of diamonds in seven days or they will use the weapons. The secret service sends James Bond to the Baham…",
-    poster: "https://image.tmdb.org/t/p/w500/wCc4qllaTDsQN8zgGkAgQrKO6N9.jpg", art: ["#3a3218", "#d9c06a"],
+    poster: "https://image.tmdb.org/t/p/w500/wCc4qllaTDsQN8zgGkAgQrKO6N9.jpg", art: ["#101b2a", "#e0562a"],
     rating: 3.2, ratingCount: 141618,
     screenings: [
       { theatre: "revue", dates: ["2027-04-18"], time: "12:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1049928~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -277,7 +290,7 @@ const MOVIES = [
     director: "Raja Gosnell", runtime: 87, country: "United States", lang: "English",
     tags: ["Mystery", "Adventure", "Comedy"],
     why: "When the Mystery Inc. gang is invited to Spooky Island, a popular amusement park, they soon discover that the attractions aren't the only things that are spooky. Strange things are happening, and it's up to Scooby, Sh…",
-    poster: "https://image.tmdb.org/t/p/w500/mTAiBJGg8mqEfnYHHbi37ZoRSZm.jpg", art: ["#101b2a", "#e0562a"],
+    poster: "https://image.tmdb.org/t/p/w500/mTAiBJGg8mqEfnYHHbi37ZoRSZm.jpg", art: ["#3a2a1a", "#f0a83c"],
     rating: 3.47, ratingCount: 946529,
     screenings: [
       { theatre: "revue", dates: ["2027-04-09"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=844649~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -288,7 +301,7 @@ const MOVIES = [
     director: "Sally Potter", runtime: 94, country: "France, Italy", lang: "English, French",
     tags: ["Drama", "Fantasy"],
     why: "England, 1600. Queen Elizabeth I promises Orlando, a young nobleman obsessed with poetry, that she will grant him land and fortune if he agrees to satisfy a very particular request.",
-    poster: "https://image.tmdb.org/t/p/w500/seRawEs8eQ8rWfkBm6QC39EQEAU.jpg", art: ["#3a2a1a", "#f0a83c"],
+    poster: "https://image.tmdb.org/t/p/w500/seRawEs8eQ8rWfkBm6QC39EQEAU.jpg", art: ["#2a3324", "#d4b26a"],
     rating: 3.9, ratingCount: 74303,
     screenings: [
       { theatre: "revue", dates: ["2027-02-21"], time: "18:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1048751~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -299,7 +312,7 @@ const MOVIES = [
     director: "Iain Softley", runtime: 105, country: "USA, United Kingdom", lang: "English, Italian",
     tags: ["Action", "Crime", "Thriller"],
     why: "Along with his new friends, a teenager who was arrested by the US Secret Service and banned from using a computer for writing a computer virus discovers a plot by a nefarious hacker, but they must use their computer s…",
-    poster: "https://image.tmdb.org/t/p/w500/qfx2EENW1sOpKNVKLzr7VOhlxkt.jpg", art: ["#2a3324", "#d4b26a"],
+    poster: "https://image.tmdb.org/t/p/w500/qfx2EENW1sOpKNVKLzr7VOhlxkt.jpg", art: ["#2b3a2f", "#e0b34d"],
     rating: 3.32, ratingCount: 112909,
     screenings: [
       { theatre: "revue", dates: ["2027-01-21"], time: "18:15", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=847397~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -310,7 +323,7 @@ const MOVIES = [
     director: "Anna Kendrick", runtime: 95, country: "USA", lang: "English",
     tags: ["Crime", "Drama", "Thriller"],
     why: "An aspiring actress crosses paths with a prolific serial killer in '70s LA when they're cast on an episode of \"The Dating Game.\"",
-    poster: "https://image.tmdb.org/t/p/w500/nc9ZqrJFbcUdlMg9lxXXtJb24jU.jpg", art: ["#2b3a2f", "#e0b34d"],
+    poster: "https://image.tmdb.org/t/p/w500/nc9ZqrJFbcUdlMg9lxXXtJb24jU.jpg", art: ["#3a2b2b", "#c94f4f"],
     rating: 3.2, ratingCount: 601631,
     screenings: [
       { theatre: "revue", dates: ["2027-02-07"], time: "19:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1048630~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -321,7 +334,7 @@ const MOVIES = [
     director: "Tristan Wheeler", runtime: 70, country: "Canada", lang: "English",
     tags: ["Comedy"],
     why: "After being dumped, a Toronto man subleases his apartment for an hour or two at a time to make rent as a 'community space.'",
-    poster: "https://image.tmdb.org/t/p/w500/ysdvDH42PLSUEoFo1vFJZw3hhhZ.jpg", art: ["#3a2b2b", "#c94f4f"],
+    poster: "https://image.tmdb.org/t/p/w500/ysdvDH42PLSUEoFo1vFJZw3hhhZ.jpg", art: ["#1f2a44", "#f0f0f0"],
     rating: 3.69, ratingCount: 213,
     screenings: [
       { theatre: "revue", dates: ["2027-01-22"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1048628~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -333,7 +346,7 @@ const MOVIES = [
     director: "Toshiya Fujita", runtime: 97, country: "Japan", lang: "English, Japanese",
     tags: ["Action", "Crime", "Drama"],
     why: "A strikingly beautiful young woman is trained from birth to be a deadly instrument of revenge against the swindlers who destroyed her family.",
-    poster: "https://image.tmdb.org/t/p/w500/wkcbaqCoYEXDUnSQ6NTnB2C7H05.jpg", art: ["#1f2a44", "#f0f0f0"],
+    poster: "https://image.tmdb.org/t/p/w500/wkcbaqCoYEXDUnSQ6NTnB2C7H05.jpg", art: ["#3a2440", "#4dd6c4"],
     rating: 4.13, ratingCount: 93523,
     screenings: [
       { theatre: "revue", dates: ["2027-01-16"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1048536~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -344,7 +357,7 @@ const MOVIES = [
     director: "Frank Borzage", runtime: 119, country: "USA", lang: "No Language",
     tags: ["4K", "Restoration", "Drama"],
     why: "In 1910s Paris, a sewer worker disillusioned with Christianity feels his prayers have been answered when he chances upon a street waif and they fall in love.",
-    poster: "https://image.tmdb.org/t/p/w500/3ETXMu5PrcVMRJpfN2Z3MwcfXzy.jpg", art: ["#3a2440", "#4dd6c4"],
+    poster: "https://image.tmdb.org/t/p/w500/3ETXMu5PrcVMRJpfN2Z3MwcfXzy.jpg", art: ["#123a3a", "#7fd4e0"],
     rating: 3.74, ratingCount: 6805,
     screenings: [
       { theatre: "revue", dates: ["2027-02-28"], time: "16:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1048538~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -355,7 +368,7 @@ const MOVIES = [
     director: "F. W. Murnau", runtime: 94, country: "USA", lang: "No Language",
     tags: ["Restoration", "Premiere", "Drama"],
     why: "A married farmer falls under the spell of a slatternly woman from the city, who tries to convince him to drown his wife.",
-    poster: "https://image.tmdb.org/t/p/w500/5V9jDm4u2QemGHbqjUyP5HmFmzf.jpg", art: ["#123a3a", "#7fd4e0"],
+    poster: "https://image.tmdb.org/t/p/w500/5V9jDm4u2QemGHbqjUyP5HmFmzf.jpg", art: ["#2a3550", "#e88b6a"],
     rating: 3.39, ratingCount: 366,
     screenings: [
       { theatre: "revue", dates: ["2027-01-31"], time: "16:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1048442~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -366,7 +379,7 @@ const MOVIES = [
     director: "Sean Stanley", runtime: 128, country: "Canada", lang: "English",
     tags: ["Premiere"],
     why: "You Can See Everything is a 2026 American meta-shot documentary film directed by Nathan Fielder and Lance Oppenheim and Lance Oppenheim. It follows Elizabeth Holmes, the founder of the defunct health technology compan…",
-    poster: "https://revuecinema.ca/wp-content/uploads/2026/11/call_the_office_tmdb-wf4yxrzmyvubhznbu9m7fqhu1yt-683x1024.jpg", art: ["#2a3550", "#e88b6a"],
+    poster: "https://revuecinema.ca/wp-content/uploads/2026/11/call_the_office_tmdb-wf4yxrzmyvubhznbu9m7fqhu1yt-683x1024.jpg", art: ["#40183a", "#f24d94"],
     rating: null, ratingCount: null,
     screenings: [
       { theatre: "revue", dates: ["2027-01-15"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1048444~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -378,11 +391,10 @@ const MOVIES = [
     director: "Dario Russo", runtime: 90, country: "Australia", lang: "English",
     tags: ["Comedy", "Fantasy"],
     why: "An affable foxhunter encounters a talking Fox who offers him an opportunity to transform his fiancée into the perfect woman.",
-    poster: "https://image.tmdb.org/t/p/w500/unIaSB9LZ0r3iZ2jBAQ2Qi5mFIp.jpg", art: ["#40183a", "#f24d94"],
+    poster: "https://image.tmdb.org/t/p/w500/unIaSB9LZ0r3iZ2jBAQ2Qi5mFIp.jpg", art: ["#24303a", "#9ab0c4"],
     rating: 3.29, ratingCount: 1114,
     screenings: [
       { theatre: "revue", dates: ["2026-12-12"], time: "19:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047234~fc639be0-110c-4035-a588-842aceff5ef6&" },
-      { theatre: "fox", dates: ["2026-12-07"], time: "21:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=669004~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
       { theatre: "fox", dates: ["2026-12-08"], time: "18:20", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=669005~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
     ],
   },
@@ -391,7 +403,7 @@ const MOVIES = [
     director: "Ridley Scott", runtime: 131, country: "United Kingdom, USA", lang: "English",
     tags: ["35mm", "Crime", "Drama"],
     why: "After having successfully eluded the authorities for years, Hannibal peacefully lives in Italy in disguise as an art scholar. Trouble strikes again when he's discovered leaving a deserving few dead in the process. He …",
-    poster: "https://image.tmdb.org/t/p/w500/v5wAZwRqpGWmyAaaJ8BBHYuNXnj.jpg", art: ["#24303a", "#9ab0c4"],
+    poster: "https://image.tmdb.org/t/p/w500/v5wAZwRqpGWmyAaaJ8BBHYuNXnj.jpg", art: ["#3a3218", "#d9c06a"],
     rating: 3.31, ratingCount: 412025,
     screenings: [
       { theatre: "revue", dates: ["2027-02-06"], time: "18:15", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047232~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -402,7 +414,7 @@ const MOVIES = [
     director: "Zach Cregger", runtime: 94, country: "USA, Germany", lang: "English",
     tags: ["35mm", "Horror", "Science Fiction"],
     why: "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos.",
-    poster: "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg", art: ["#3a3218", "#d9c06a"],
+    poster: "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg", art: ["#101b2a", "#e0562a"],
     rating: 3.74, ratingCount: 1939908,
     screenings: [
       { theatre: "revue", dates: ["2027-02-27"], time: "18:45", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047124~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -413,7 +425,7 @@ const MOVIES = [
     director: "György Pálfi", runtime: 96, country: "Germany, Hungary", lang: "Greek",
     tags: ["Premiere", "Adventure", "Drama"],
     why: "Escaping from a chicken farm, a hen finds refuge in the courtyard of a crumbling restaurant. There, she discovers love, confronts the pecking order, and fights to protect her eggs from a greedy owner. Her droll yet to…",
-    poster: "https://image.tmdb.org/t/p/w500/q1HgK2pyhKfWCALvJTN9Gq9gBu4.jpg", art: ["#101b2a", "#e0562a"],
+    poster: "https://image.tmdb.org/t/p/w500/q1HgK2pyhKfWCALvJTN9Gq9gBu4.jpg", art: ["#3a2a1a", "#f0a83c"],
     rating: null, ratingCount: null,
     screenings: [
       { theatre: "revue", dates: ["2027-01-16"], time: "18:45", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1047126~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -425,7 +437,7 @@ const MOVIES = [
     director: "Nathan Fielder, Lance Oppenheim", runtime: 174, country: "USA", lang: "English",
     tags: ["Documentary"],
     why: "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becom…",
-    poster: "https://image.tmdb.org/t/p/w500/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg", art: ["#3a2a1a", "#f0a83c"],
+    poster: "https://image.tmdb.org/t/p/w500/Ap8QwmKfSjYbWC4XIP8w9pdn72O.jpg", art: ["#2a3324", "#d4b26a"],
     rating: 4.6, ratingCount: 585578,
     screenings: [
       { theatre: "revue", dates: ["2026-12-27"], time: "12:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1046313~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -447,7 +459,7 @@ const MOVIES = [
     director: "Paul Verhoeven", runtime: 129, country: "USA", lang: "English",
     tags: ["35mm", "Adventure", "Action"],
     why: "Set in the future, the story follows a young soldier named Johnny Rico and his exploits in the Mobile Infantry. Rico's military career progresses from recruit to non-commissioned officer and finally to officer against…",
-    poster: "https://image.tmdb.org/t/p/w500/cxCmv23O7p3hyHwqoktHYkZcGsY.jpg", art: ["#2a3324", "#d4b26a"],
+    poster: "https://image.tmdb.org/t/p/w500/cxCmv23O7p3hyHwqoktHYkZcGsY.jpg", art: ["#2b3a2f", "#e0b34d"],
     rating: 3.85, ratingCount: 361190,
     screenings: [
       { theatre: "revue", dates: ["2027-02-05"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=839347~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -458,7 +470,7 @@ const MOVIES = [
     director: "Andy Morahan, David Austin", runtime: 113, country: "United Kingdom", lang: "English",
     tags: ["Music"],
     why: "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30–31 May…",
-    poster: "https://image.tmdb.org/t/p/w500/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg", art: ["#2b3a2f", "#e0b34d"],
+    poster: "https://image.tmdb.org/t/p/w500/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg", art: ["#3a2b2b", "#c94f4f"],
     rating: 4.15, ratingCount: 1997,
     screenings: [
       { theatre: "revue", dates: ["2026-12-29"], time: "18:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1046292~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -470,7 +482,7 @@ const MOVIES = [
     director: "Guy Hamilton", runtime: 110, country: "United Kingdom, USA", lang: "Mandarin, English",
     tags: ["4K", "Restoration", "Adventure"],
     why: "Special agent 007 comes face to face with one of the most notorious villains of all time, and now he must outwit and outgun the powerful tycoon to prevent him from cashing in on a devious scheme to raid Fort Knox -- a…",
-    poster: "https://image.tmdb.org/t/p/w500/aKNFzaqQgPzsGXnsMc4kJH5hFIV.jpg", art: ["#3a2b2b", "#c94f4f"],
+    poster: "https://image.tmdb.org/t/p/w500/aKNFzaqQgPzsGXnsMc4kJH5hFIV.jpg", art: ["#1f2a44", "#f0f0f0"],
     rating: 3.76, ratingCount: 254451,
     screenings: [
       { theatre: "revue", dates: ["2027-03-07"], time: "13:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1046106~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -481,7 +493,7 @@ const MOVIES = [
     director: "Terence Young", runtime: 115, country: "United Kingdom", lang: "English, Russian",
     tags: ["4K", "Restoration", "Action"],
     why: "Agent 007 is back in the second installment of the James Bond series, this time battling a secret crime organization known as SPECTRE. Russians Rosa Klebb and Kronsteen are out to snatch a decoding device known as the…",
-    poster: "https://image.tmdb.org/t/p/w500/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg", art: ["#1f2a44", "#f0f0f0"],
+    poster: "https://image.tmdb.org/t/p/w500/zx4V17FP8oclNvOpTgs2iCCtiYk.jpg", art: ["#3a2440", "#4dd6c4"],
     rating: 3.59, ratingCount: 200579,
     screenings: [
       { theatre: "revue", dates: ["2027-02-07"], time: "13:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1046104~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -492,7 +504,7 @@ const MOVIES = [
     director: "Terence Young", runtime: 110, country: "United Kingdom", lang: "English, French",
     tags: ["4K", "Restoration", "Adventure"],
     why: "Agent 007 battles mysterious Dr. No, a scientific genius bent on destroying the U.S. space program. As the countdown to disaster begins, Bond must go to Jamaica, where he encounters beautiful Honey Ryder, to confront …",
-    poster: "https://image.tmdb.org/t/p/w500/9zCOLJmLNst0sCPZlkW1IRoH65E.jpg", art: ["#3a2440", "#4dd6c4"],
+    poster: "https://image.tmdb.org/t/p/w500/9zCOLJmLNst0sCPZlkW1IRoH65E.jpg", art: ["#123a3a", "#7fd4e0"],
     rating: 3.4, ratingCount: 253481,
     screenings: [
       { theatre: "revue", dates: ["2027-01-03"], time: "16:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1046099~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -503,7 +515,7 @@ const MOVIES = [
     director: "Makoto Shinkai", runtime: 106, country: "Japan", lang: "Japanese",
     tags: ["Animation", "Romance", "Drama"],
     why: "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen ra…",
-    poster: "https://image.tmdb.org/t/p/w500/vfJFJPepRKapMd5G2ro7klIRysq.jpg", art: ["#123a3a", "#7fd4e0"],
+    poster: "https://image.tmdb.org/t/p/w500/vfJFJPepRKapMd5G2ro7klIRysq.jpg", art: ["#2a3550", "#e88b6a"],
     rating: 4.24, ratingCount: 1737509,
     screenings: [
       { theatre: "revue", dates: ["2027-02-01"], time: "18:45", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1046061~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -515,7 +527,7 @@ const MOVIES = [
     director: "Mick Jackson", runtime: 129, country: "USA", lang: "English, Hungarian",
     tags: ["Action", "Drama", "Romance"],
     why: "A former Secret Service agent grudgingly takes an assignment to protect a pop idol who's threatened by a crazed fan. At first, the safety-obsessed bodyguard and the self-indulgent diva totally clash. But before long, …",
-    poster: "https://image.tmdb.org/t/p/w500/ihWF0uY1xnKqw9YK7ZHNLUZOhcO.jpg", art: ["#2a3550", "#e88b6a"],
+    poster: "https://image.tmdb.org/t/p/w500/ihWF0uY1xnKqw9YK7ZHNLUZOhcO.jpg", art: ["#40183a", "#f24d94"],
     rating: 3.3, ratingCount: 151792,
     screenings: [
       { theatre: "revue", dates: ["2027-03-12"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1045427~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -526,7 +538,7 @@ const MOVIES = [
     director: "Andrew Adamson", runtime: 143, country: "United Kingdom, USA", lang: "English, German",
     tags: ["Adventure", "Family", "Fantasy"],
     why: "Four kids travel through a wardrobe to the land of Narnia and learn of their destiny to free it with the guidance of a mystical lion.",
-    poster: "https://image.tmdb.org/t/p/w500/iREd0rNCjYdf5Ar0vfaW32yrkm.jpg", art: ["#40183a", "#f24d94"],
+    poster: "https://image.tmdb.org/t/p/w500/iREd0rNCjYdf5Ar0vfaW32yrkm.jpg", art: ["#24303a", "#9ab0c4"],
     rating: 3.68, ratingCount: 1168887,
     screenings: [
       { theatre: "revue", dates: ["2027-02-06"], time: "15:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1044193~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -537,7 +549,7 @@ const MOVIES = [
     director: "Hayao Miyazaki", runtime: 119, country: "Japan", lang: "Japanese",
     tags: ["Fantasy", "Animation", "Adventure"],
     why: "Sophie, a young milliner, is turned into an elderly woman by a witch who enters her shop and curses her. She encounters a wizard named Howl and gets caught up in his resistance to fighting for the king.",
-    poster: "https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg", art: ["#24303a", "#9ab0c4"],
+    poster: "https://image.tmdb.org/t/p/w500/13kOl2v0nD2OLbVSHnHk8GUFEhO.jpg", art: ["#3a3218", "#d9c06a"],
     rating: 4.36, ratingCount: 2794095,
     screenings: [
       { theatre: "revue", dates: ["2026-12-29"], time: "12:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1044153~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -548,7 +560,7 @@ const MOVIES = [
     director: "Hayao Miyazaki", runtime: 103, country: "Japan", lang: "Japanese",
     tags: ["Animation", "Family", "Fantasy"],
     why: "A young witch, on her mandatory year of independent life, finds fitting into a new community difficult while she supports herself by running an air courier service.",
-    poster: "https://image.tmdb.org/t/p/w500/Aufa4YdZIv4AXpR9rznwVA5SEfd.jpg", art: ["#3a3218", "#d9c06a"],
+    poster: "https://image.tmdb.org/t/p/w500/Aufa4YdZIv4AXpR9rznwVA5SEfd.jpg", art: ["#101b2a", "#e0562a"],
     rating: 4.15, ratingCount: 1315862,
     screenings: [
       { theatre: "revue", dates: ["2026-12-28"], time: "12:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=852550~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -560,15 +572,13 @@ const MOVIES = [
     director: "Travis Knight", runtime: 132, country: "USA", lang: "English",
     tags: ["Animation", "Adventure", "Fantasy"],
     why: "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a…",
-    poster: "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg", art: ["#101b2a", "#e0562a"],
+    poster: "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg", art: ["#3a2a1a", "#f0a83c"],
     rating: 4.41, ratingCount: 46550,
     screenings: [
       { theatre: "revue", dates: ["2026-12-31"], time: "12:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1044051~fc639be0-110c-4035-a588-842aceff5ef6&" },
       { theatre: "revue", dates: ["2027-01-02"], time: "11:00", format: "", url: "https://revuecinema.ca/films/toon-holiday-wildwood-2026/" },
       { theatre: "revue", dates: ["2027-01-03"], time: "13:00", format: "", url: "https://revuecinema.ca/films/toon-holiday-wildwood-2026/" },
       { theatre: "fox", dates: ["2026-12-21"], time: "13:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672119~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "12:50", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=687154474&aud=2&ptime=12:50&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "15:50", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=687154474&aud=2&ptime=15:50&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "18:50", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=687154474&aud=2&ptime=18:50&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-09"], time: "12:50", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=687154474&aud=2&ptime=12:50&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-09"], time: "15:50", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=687154474&aud=2&ptime=15:50&ptype=G" },
@@ -583,7 +593,7 @@ const MOVIES = [
     director: "Penny Marshall", runtime: 123, country: "USA", lang: "English, Hausa",
     tags: ["35mm", "Family", "Fantasy"],
     why: "Good-natured Reverend Henry Biggs finds that his marriage to choir mistress Julia is flagging, due to his constant absence caring for the deprived neighborhood they live in. On top of all this, his church is coming un…",
-    poster: "https://image.tmdb.org/t/p/w500/z1mU4g9poAgoDQRNLcfNdj3iiMs.jpg", art: ["#3a2a1a", "#f0a83c"],
+    poster: "https://image.tmdb.org/t/p/w500/z1mU4g9poAgoDQRNLcfNdj3iiMs.jpg", art: ["#2a3324", "#d4b26a"],
     rating: 3.19, ratingCount: 12519,
     screenings: [
       { theatre: "revue", dates: ["2026-12-21"], time: "18:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043764~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -594,7 +604,7 @@ const MOVIES = [
     director: "Tony Gilroy", runtime: 120, country: "USA", lang: "English",
     tags: ["Drama", "Thriller", "Crime"],
     why: "A law firm brings in its \"fixer\" to remedy the situation after a lawyer has a breakdown while representing a chemical company that he knows is guilty in a multi-billion dollar class action suit.",
-    poster: "https://image.tmdb.org/t/p/w500/hhkW4yVIGo8Bee3UITKvqOvhNMG.jpg", art: ["#2a3324", "#d4b26a"],
+    poster: "https://image.tmdb.org/t/p/w500/hhkW4yVIGo8Bee3UITKvqOvhNMG.jpg", art: ["#2b3a2f", "#e0b34d"],
     rating: 3.83, ratingCount: 157283,
     screenings: [
       { theatre: "revue", dates: ["2026-12-11"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043760~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -605,7 +615,7 @@ const MOVIES = [
     director: "Michael Haneke", runtime: 110, country: "Austria, Switzerland", lang: "Arabic, English",
     tags: ["Crime", "Drama"],
     why: "A 14-year-old video enthusiast obsessed with violent films decides to make one of his own and show it to his parents, with tragic results.",
-    poster: "https://image.tmdb.org/t/p/w500/gCjViGVeChg4TAJqPEbeVHrTpGB.jpg", art: ["#2b3a2f", "#e0b34d"],
+    poster: "https://image.tmdb.org/t/p/w500/gCjViGVeChg4TAJqPEbeVHrTpGB.jpg", art: ["#3a2b2b", "#c94f4f"],
     rating: 3.6, ratingCount: 62464,
     screenings: [
       { theatre: "revue", dates: ["2026-12-27"], time: "16:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043762~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -616,7 +626,7 @@ const MOVIES = [
     director: "Tim Fywell", runtime: 98, country: "USA, Canada", lang: "English",
     tags: ["Family", "Drama", "Comedy"],
     why: "With the help of her coach, her mom, and the boy who drives the Zamboni, nothing can stop Casey Carlyle from realizing her dream to be a champion figure skater.",
-    poster: "https://image.tmdb.org/t/p/w500/ptOO4Or8KyB4k3BRyyUvAPJCfYe.jpg", art: ["#3a2b2b", "#c94f4f"],
+    poster: "https://image.tmdb.org/t/p/w500/ptOO4Or8KyB4k3BRyyUvAPJCfYe.jpg", art: ["#1f2a44", "#f0f0f0"],
     rating: 3.33, ratingCount: 102889,
     screenings: [
       { theatre: "revue", dates: ["2026-12-30"], time: "18:45", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043401~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -627,7 +637,7 @@ const MOVIES = [
     director: "David Silverman", runtime: 87, country: "USA", lang: "English",
     tags: ["Animation", "Comedy", "Family"],
     why: "After Homer accidentally pollutes the town's water supply, Springfield is encased in a gigantic dome by the EPA and the Simpsons are declared fugitives.",
-    poster: "https://image.tmdb.org/t/p/w500/s3b8TZWwmkYc2KoJ5zk77qB6PzY.jpg", art: ["#1f2a44", "#f0f0f0"],
+    poster: "https://image.tmdb.org/t/p/w500/s3b8TZWwmkYc2KoJ5zk77qB6PzY.jpg", art: ["#3a2440", "#4dd6c4"],
     rating: 3.53, ratingCount: 660868,
     screenings: [
       { theatre: "revue", dates: ["2027-01-01"], time: "19:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043389~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -638,7 +648,7 @@ const MOVIES = [
     director: "Martin McDonagh", runtime: 108, country: "United Kingdom, USA", lang: "English",
     tags: ["Comedy", "Drama", "Crime"],
     why: "Ray and Ken, two hit men, are in Bruges, Belgium, waiting for their next mission. While they are there they have time to think and discuss their previous assignment. When the mission is revealed to Ken, it is not what…",
-    poster: "https://image.tmdb.org/t/p/w500/vz3Vd6nfq9YZrVvyYx5RHFaYKV3.jpg", art: ["#3a2440", "#4dd6c4"],
+    poster: "https://image.tmdb.org/t/p/w500/vz3Vd6nfq9YZrVvyYx5RHFaYKV3.jpg", art: ["#123a3a", "#7fd4e0"],
     rating: 4.12, ratingCount: 681687,
     screenings: [
       { theatre: "revue", dates: ["2026-12-10"], time: "18:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043387~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -649,7 +659,7 @@ const MOVIES = [
     director: "Peter Farrelly", runtime: 128, country: "USA, Australia", lang: "English",
     tags: ["Drama", "History"],
     why: "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on him…",
-    poster: "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg", art: ["#123a3a", "#7fd4e0"],
+    poster: "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg", art: ["#2a3550", "#e88b6a"],
     rating: 3.65, ratingCount: 3874,
     screenings: [
       { theatre: "revue", dates: ["2026-12-18"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043391~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -664,7 +674,7 @@ const MOVIES = [
     director: "Wes Anderson", runtime: 100, country: "USA, Germany", lang: "English, French",
     tags: ["Comedy", "Drama"],
     why: "The Grand Budapest Hotel tells of a legendary concierge at a famous European hotel between the wars and his friendship with a young employee who becomes his trusted protégé. The story involves the theft and recovery o…",
-    poster: "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg", art: ["#2a3550", "#e88b6a"],
+    poster: "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg", art: ["#40183a", "#f24d94"],
     rating: 4.24, ratingCount: 3523548,
     screenings: [
       { theatre: "revue", dates: ["2027-01-26"], time: "18:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043277~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -675,7 +685,7 @@ const MOVIES = [
     director: "Marco Nguyen, Nicolas Athané", runtime: 85, country: "France, Belgium", lang: "French, English",
     tags: ["Animation", "Comedy"],
     why: "When Heterosis, a mysterious virus that turns gay men straight, sweeps through the Parisian gay scene, Jim, the six-packed sovereign of the Gym Queens, goes from Pride royalty to social outcast. With only Lucien, a fr…",
-    poster: "https://image.tmdb.org/t/p/w500/nvmGrOzolKlW1z90rLudSjPm9cG.jpg", art: ["#40183a", "#f24d94"],
+    poster: "https://image.tmdb.org/t/p/w500/nvmGrOzolKlW1z90rLudSjPm9cG.jpg", art: ["#24303a", "#9ab0c4"],
     rating: 3.98, ratingCount: 53074,
     screenings: [
       { theatre: "revue", dates: ["2026-12-30"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043279~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -686,7 +696,7 @@ const MOVIES = [
     director: "Greta Gerwig", runtime: 94, country: "USA", lang: "English",
     tags: ["Drama", "Comedy"],
     why: "Lady Bird McPherson, a strong willed, deeply opinionated, artistic 17 year old comes of age in Sacramento. Her relationship with her mother and her upbringing are questioned and tested as she plans to head off to coll…",
-    poster: "https://image.tmdb.org/t/p/w500/gl66K7zRdtNYGrxyS2YDUP5ASZd.jpg", art: ["#24303a", "#9ab0c4"],
+    poster: "https://image.tmdb.org/t/p/w500/gl66K7zRdtNYGrxyS2YDUP5ASZd.jpg", art: ["#3a3218", "#d9c06a"],
     rating: 3.81, ratingCount: 3300780,
     screenings: [
       { theatre: "revue", dates: ["2026-12-17"], time: "18:45", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043218~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -697,7 +707,7 @@ const MOVIES = [
     director: "Martin Scorsese", runtime: 119, country: "USA", lang: "English, Spanish",
     tags: ["Drama"],
     why: "Former pool hustler \"Fast Eddie\" Felson decides he wants to return to the game by taking a pupil. He meets talented but green Vincent Lauria and proposes a partnership. As they tour pool halls, Eddie teaches Vincent t…",
-    poster: "https://image.tmdb.org/t/p/w500/dVdnHmdQu3JtLAAksjTmTEF76gD.jpg", art: ["#3a3218", "#d9c06a"],
+    poster: "https://image.tmdb.org/t/p/w500/dVdnHmdQu3JtLAAksjTmTEF76gD.jpg", art: ["#101b2a", "#e0562a"],
     rating: 3.74, ratingCount: 147373,
     screenings: [
       { theatre: "revue", dates: ["2026-12-16"], time: "18:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1043102~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -708,7 +718,7 @@ const MOVIES = [
     director: "Ralph Bakshi", runtime: 82, country: "USA", lang: "English",
     tags: ["4K", "Restoration", "Animation"],
     why: "The villainous Nekron and his mother, Queen Juliana, plot against the human race from their frigid fortress. Creating mass destruction with huge glaciers, mother and son incur the wrath of Larn, a warrior whose entire…",
-    poster: "https://image.tmdb.org/t/p/w500/qj7j4vbdQKW8JXjyFHpIJlFrbmY.jpg", art: ["#101b2a", "#e0562a"],
+    poster: "https://image.tmdb.org/t/p/w500/qj7j4vbdQKW8JXjyFHpIJlFrbmY.jpg", art: ["#3a2a1a", "#f0a83c"],
     rating: 3.12, ratingCount: 21544,
     screenings: [
       { theatre: "revue", dates: ["2026-12-28"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1042967~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -719,7 +729,7 @@ const MOVIES = [
     director: "Michael Schaack", runtime: 82, country: "Germany", lang: "German",
     tags: ["4K", "Restoration", "Animation"],
     why: "A domestic house cat named Francis investigates the grisly feline murders taking place in his new neighborhood.",
-    poster: "https://image.tmdb.org/t/p/w500/bI9fGbmtQhtHRTNaZXnFjDzoxtI.jpg", art: ["#3a2a1a", "#f0a83c"],
+    poster: "https://image.tmdb.org/t/p/w500/bI9fGbmtQhtHRTNaZXnFjDzoxtI.jpg", art: ["#2a3324", "#d4b26a"],
     rating: 3.56, ratingCount: 14907,
     screenings: [
       { theatre: "revue", dates: ["2026-12-29"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1042970~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -730,7 +740,7 @@ const MOVIES = [
     director: "Jon Favreau", runtime: 97, country: "USA", lang: "English",
     tags: ["Comedy", "Family", "Fantasy"],
     why: "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging fee…",
-    poster: "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg", art: ["#2a3324", "#d4b26a"],
+    poster: "https://image.tmdb.org/t/p/w500/oOleziEempUPu96jkGs0Pj6tKxj.jpg", art: ["#2b3a2f", "#e0b34d"],
     rating: 3.45, ratingCount: 1138004,
     screenings: [
       { theatre: "revue", dates: ["2026-12-09"], time: "18:45", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=824623~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -762,7 +772,7 @@ const MOVIES = [
     director: "Andrew Davis", runtime: 99, country: "USA", lang: "English, Spanish",
     tags: ["35mm", "Action", "Crime"],
     why: "Nico Toscani is an Italian immigrant, American patriot, ex-CIA agent, aikido specialist and unorthodox Chicago policeman. He is as committed to his job as he is to his personalized brand of justice—expert and thorough…",
-    poster: "https://image.tmdb.org/t/p/w500/pS6j4cIrv1LWSIk5NxYvpQwNTsT.jpg", art: ["#2b3a2f", "#e0b34d"],
+    poster: "https://image.tmdb.org/t/p/w500/pS6j4cIrv1LWSIk5NxYvpQwNTsT.jpg", art: ["#3a2b2b", "#c94f4f"],
     rating: 2.86, ratingCount: 18750,
     screenings: [
       { theatre: "revue", dates: ["2026-12-19"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1042282~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -773,7 +783,7 @@ const MOVIES = [
     director: "Spike Lee", runtime: 202, country: "USA, Netherlands Antilles", lang: "Arabic, English",
     tags: ["35mm", "Drama", "History"],
     why: "A tribute to the controversial black activist and leader of the struggle for black liberation. He hit bottom during his imprisonment in the '50s, he became a Black Muslim and then a leader in the Nation of Islam. His …",
-    poster: "https://image.tmdb.org/t/p/w500/o2s9ow0uRRm1BcF3teznk5twd90.jpg", art: ["#3a2b2b", "#c94f4f"],
+    poster: "https://image.tmdb.org/t/p/w500/o2s9ow0uRRm1BcF3teznk5twd90.jpg", art: ["#1f2a44", "#f0f0f0"],
     rating: 4.3, ratingCount: 230828,
     screenings: [
       { theatre: "revue", dates: ["2027-02-20"], time: "12:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1041887~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -785,7 +795,7 @@ const MOVIES = [
     director: "Tom Hooper", runtime: 158, country: "USA", lang: "English",
     tags: [],
     why: "Frozen is a 2013 American animated musical fantasy film produced by Walt Disney Animation Studios, loosely inspired by Hans Christian Andersen's 1844 fairy tale \"The Snow Queen\". Directed by Chris Buck and Jennifer Le…",
-    poster: "https://revuecinema.ca/wp-content/uploads/2026/10/les_miserables_tmdb-6cuzbs2lb8at7qqr64mlxg2ryrb-683x1024.jpg", art: ["#1f2a44", "#f0f0f0"],
+    poster: "https://revuecinema.ca/wp-content/uploads/2026/10/les_miserables_tmdb-6cuzbs2lb8at7qqr64mlxg2ryrb-683x1024.jpg", art: ["#3a2440", "#4dd6c4"],
     rating: null, ratingCount: null,
     screenings: [
       { theatre: "revue", dates: ["2026-12-12"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1041516~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -796,7 +806,7 @@ const MOVIES = [
     director: "Ridley Scott", runtime: 118, country: "USA, Hong Kong", lang: "English, German",
     tags: ["35mm", "Science Fiction", "Drama"],
     why: "In the smog-choked dystopian Los Angeles of 2019, blade runner Rick Deckard is called out of retirement to terminate a quartet of replicants who have escaped to Earth seeking their creator for a way to extend their sh…",
-    poster: "https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg", art: ["#3a2440", "#4dd6c4"],
+    poster: "https://image.tmdb.org/t/p/w500/63N9uy8nd9j7Eog2axPQ8lbr3Wj.jpg", art: ["#123a3a", "#7fd4e0"],
     rating: 4.09, ratingCount: 1558867,
     screenings: [
       { theatre: "revue", dates: ["2027-01-02"], time: "14:15", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1041885~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -807,7 +817,7 @@ const MOVIES = [
     director: "Various", runtime: 110, country: "Australia", lang: "English",
     tags: [],
     why: "Mark Polonia is an independent American B movie filmmaker from Wellsboro, Pennsylvania, United States, with over 100 director credits. He is married to actress Maria Davis.",
-    poster: "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail", art: ["#123a3a", "#7fd4e0"],
+    poster: "https://thumb.wikimedia.org/wikipedia/en/thumb/8/8a/OOjs_UI_icon_edit-ltr-progressive.svg/20px-OOjs_UI_icon_edit-ltr-progressive.svg.png?utm_source=en.wikipedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail", art: ["#2a3550", "#e88b6a"],
     rating: null, ratingCount: null,
     screenings: [
       { theatre: "revue", dates: ["2026-12-15"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1041518~fc639be0-110c-4035-a588-842aceff5ef6&" },
@@ -818,21 +828,10 @@ const MOVIES = [
     director: "Robert Wise", runtime: 92, country: "USA", lang: "German, English",
     tags: ["Science Fiction", "Thriller", "Drama"],
     why: "An alien and a robot land on Earth after World War II and tell mankind to be peaceful or face destruction.",
-    poster: "https://image.tmdb.org/t/p/w500/eslDNzf0LF1m9GsgUXlmyfTcC6Y.jpg", art: ["#2a3550", "#e88b6a"],
+    poster: "https://image.tmdb.org/t/p/w500/eslDNzf0LF1m9GsgUXlmyfTcC6Y.jpg", art: ["#40183a", "#f24d94"],
     rating: 3.83, ratingCount: 55425,
     screenings: [
       { theatre: "revue", dates: ["2027-01-24"], time: "19:00", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1041281~fc639be0-110c-4035-a588-842aceff5ef6&" },
-    ],
-  },
-  {
-    id: "welcome-space-brothers", title: "Welcome Space Brothers", year: 2026,
-    director: "Jodi Wille", runtime: 101, country: "USA", lang: "English",
-    tags: ["Premiere", "Documentary"],
-    why: "The true story of The Unarius Academy of Science, a long-running extraterrestrial-channeling spiritual school in El Cajon, California that in the late 1970s became a wildly prolific filmmaking and art collective under…",
-    poster: "https://image.tmdb.org/t/p/w500/26dUVV7Ej22cYwll2DXvYNUmj2Z.jpg", art: ["#40183a", "#f24d94"],
-    rating: null, ratingCount: null,
-    screenings: [
-      { theatre: "revue", dates: ["2026-12-07"], time: "21:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1041273~fc639be0-110c-4035-a588-842aceff5ef6&" },
     ],
   },
   {
@@ -866,8 +865,7 @@ const MOVIES = [
     poster: "https://image.tmdb.org/t/p/w500/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg", art: ["#101b2a", "#e0562a"],
     rating: 3.89, ratingCount: 954,
     screenings: [
-      { theatre: "revue", dates: ["2026-12-07"], time: "15:30", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1040141~fc639be0-110c-4035-a588-842aceff5ef6&" },
-      { theatre: "revue", dates: ["2026-12-08"], time: "18:15", format: "", url: "https://revuecinema.ca/films/godzilla-minus-zero/" },
+      { theatre: "revue", dates: ["2026-12-08"], time: "18:15", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1040141~fc639be0-110c-4035-a588-842aceff5ef6&" },
       { theatre: "revue", dates: ["2026-12-10"], time: "15:30", format: "", url: "https://revuecinema.ca/films/godzilla-minus-zero/" },
     ],
   },
@@ -883,14 +881,67 @@ const MOVIES = [
     ],
   },
   {
-    id: "sliding-doors", title: "Sliding Doors", year: 1998,
-    director: "Peter Howitt", runtime: 99, country: "United Kingdom, USA", lang: "English",
-    tags: ["Comedy", "Drama", "Fantasy"],
-    why: "Helen, a London ad executive, is fired from her job and rushes out to catch a train, but, as she runs down, her life suddenly splits off. In one version she catches the train; in the second, she misses it. Her whole l…",
-    poster: "https://image.tmdb.org/t/p/w500/s8VOVTywXZIIHqdEjkCZziH0ebq.jpg", art: ["#2a3324", "#d4b26a"],
-    rating: 3.08, ratingCount: 76322,
+    id: "wild-horse-nine", title: "Wild Horse Nine", year: 2026,
+    director: "Martin McDonagh", runtime: 117, country: "United Kingdom, United States", lang: "English, Spanish",
+    tags: ["Comedy", "Crime", "Thriller"],
+    why: "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with th…",
+    poster: "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg", art: ["#2a3324", "#d4b26a"],
+    rating: 4.14, ratingCount: 370047,
     screenings: [
-      { theatre: "revue", dates: ["2027-01-25"], time: "18:45", format: "", url: "https://prod3.agileticketing.net/websales/pages/info.aspx?evtinfo=1040058~fc639be0-110c-4035-a588-842aceff5ef6&" },
+      { theatre: "fox", dates: ["2026-12-18"], time: "18:40", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672121~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+      { theatre: "fox", dates: ["2026-12-19"], time: "15:20", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672122~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+      { theatre: "fox", dates: ["2026-12-20"], time: "17:40", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672123~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+      { theatre: "fox", dates: ["2026-12-21"], time: "18:20", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672124~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+      { theatre: "fox", dates: ["2026-12-22"], time: "15:15", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672125~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+      { theatre: "fox", dates: ["2026-12-23"], time: "18:10", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672126~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+    ],
+  },
+  {
+    id: "tokyo-godfathers", title: "Tokyo Godfathers", year: 2003,
+    director: "Satoshi Kon", runtime: 92, country: "Japan", lang: "English, Japanese",
+    tags: ["Animation", "Drama", "Comedy"],
+    why: "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
+    poster: "https://image.tmdb.org/t/p/w500/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg", art: ["#2b3a2f", "#e0b34d"],
+    rating: 4.26, ratingCount: 284628,
+    screenings: [
+      { theatre: "fox", dates: ["2026-12-20"], time: "20:40", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668299~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+      { theatre: "fox", dates: ["2026-12-21"], time: "21:15", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668300~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+    ],
+  },
+  {
+    id: "the-only-living-pickpocket-in-new-york", title: "The Only Living Pickpocket in New York", year: 2026,
+    director: "Noah Segan", runtime: 88, country: "United States", lang: "English",
+    tags: ["Crime", "Drama", "Thriller"],
+    why: "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggl…",
+    poster: "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg", art: ["#3a2b2b", "#c94f4f"],
+    rating: 3.45, ratingCount: 49675,
+    screenings: [
+      { theatre: "fox", dates: ["2026-12-18"], time: "16:15", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672113~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+      { theatre: "fox", dates: ["2026-12-20"], time: "12:40", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672114~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+      { theatre: "fox", dates: ["2026-12-21"], time: "16:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672115~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+    ],
+  },
+  {
+    id: "the-nightmare-before-christmas", title: "The Nightmare Before Christmas", year: 1993,
+    director: "Henry Selick", runtime: 76, country: "United States", lang: "English",
+    tags: ["Fantasy", "Animation", "Family"],
+    why: "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts …",
+    poster: "https://image.tmdb.org/t/p/w500/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg", art: ["#1f2a44", "#f0f0f0"],
+    rating: 3.97, ratingCount: 2135282,
+    screenings: [
+      { theatre: "fox", dates: ["2026-12-12"], time: "16:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670741~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+    ],
+  },
+  {
+    id: "the-muppet-christmas-carol", title: "The Muppet Christmas Carol", year: 1992,
+    director: "Brian Henson", runtime: 86, country: "United States", lang: "English",
+    tags: ["Music", "Comedy", "Family"],
+    why: "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
+    poster: "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg", art: ["#3a2440", "#4dd6c4"],
+    rating: 4.05, ratingCount: 397111,
+    screenings: [
+      { theatre: "fox", dates: ["2026-12-19"], time: "12:30", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=669717~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+      { theatre: "fox", dates: ["2026-12-22"], time: "12:45", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=669716~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
     ],
   },
   {
@@ -898,7 +949,7 @@ const MOVIES = [
     director: "Ti West", runtime: 95, country: "United States", lang: "English",
     tags: ["Horror", "Mystery"],
     why: "A young college student who’s struggling financially takes a strange babysitting job which coincides with a full lunar eclipse. She slowly realizes her clients harbor a terrifying secret, putting her life in mortal da…",
-    poster: "https://image.tmdb.org/t/p/w500/4abKUbc9IbsndbaY1hacN1iPM0Y.jpg", art: ["#2b3a2f", "#e0b34d"],
+    poster: "https://image.tmdb.org/t/p/w500/4abKUbc9IbsndbaY1hacN1iPM0Y.jpg", art: ["#123a3a", "#7fd4e0"],
     rating: 3.27, ratingCount: 109518,
     screenings: [
       { theatre: "fox", dates: ["2026-12-11"], time: "21:45", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670737~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -910,7 +961,7 @@ const MOVIES = [
     director: "Ken Russell", runtime: 112, country: "United Kingdom", lang: "English, Latin",
     tags: ["Drama", "History", "Horror"],
     why: "In 1634 France, charismatic Father Urbain Grandier becomes the target of sexually depraved Sister Jeanne's accusations of witchcraft, which corrupt officials of church and state are all too happy to exploit.​​​​​​​​​​…",
-    poster: "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg", art: ["#3a2b2b", "#c94f4f"],
+    poster: "https://image.tmdb.org/t/p/w500/y1k7eiOFc6fzm8XeTa1kNGx6JIs.jpg", art: ["#2a3550", "#e88b6a"],
     rating: 4.28, ratingCount: 232035,
     screenings: [
       { theatre: "fox", dates: ["2026-12-09"], time: "21:40", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668997~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -921,7 +972,7 @@ const MOVIES = [
     director: "Jesse Eisenberg", runtime: 105, country: "United States", lang: "English",
     tags: ["Music", "Comedy", "Drama"],
     why: "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her margin…",
-    poster: "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg", art: ["#1f2a44", "#f0f0f0"],
+    poster: "https://image.tmdb.org/t/p/w500/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg", art: ["#40183a", "#f24d94"],
     rating: 4.06, ratingCount: 17528,
     screenings: [
       { theatre: "fox", dates: ["2026-12-26"], time: "13:20", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=673709~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -942,7 +993,7 @@ const MOVIES = [
     director: "Michael Curtiz", runtime: 120, country: "United States", lang: "English",
     tags: ["Sing-Along", "Comedy", "Music"],
     why: "Two talented song-and-dance men team up after the war to become one of the hottest acts in show business. In time they befriend and become romantically involved with the beautiful Haynes sisters who comprise a sister …",
-    poster: "https://image.tmdb.org/t/p/w500/A5kBQsHKbIptxJyELEpHQJROCRj.jpg", art: ["#3a2440", "#4dd6c4"],
+    poster: "https://image.tmdb.org/t/p/w500/A5kBQsHKbIptxJyELEpHQJROCRj.jpg", art: ["#24303a", "#9ab0c4"],
     rating: 3.69, ratingCount: 107402,
     screenings: [
       { theatre: "fox", dates: ["2026-12-13"], time: "15:10", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670745~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -953,7 +1004,7 @@ const MOVIES = [
     director: "John G. Avildsen", runtime: 119, country: "United States", lang: "English, Italian",
     tags: ["Drama"],
     why: "Rocky Balboa is a Philadelphia club fighter who seems to be going nowhere. But when a stroke of fate puts him in the ring with a world heavyweight champion, Rocky knows that it's his one shot at the big time — a once-…",
-    poster: "https://image.tmdb.org/t/p/w500/raayaQ9WTUGolsYHPWc2bGonu58.jpg", art: ["#123a3a", "#7fd4e0"],
+    poster: "https://image.tmdb.org/t/p/w500/raayaQ9WTUGolsYHPWc2bGonu58.jpg", art: ["#3a3218", "#d9c06a"],
     rating: 4.12, ratingCount: 1180235,
     screenings: [
       { theatre: "fox", dates: ["2026-12-15"], time: "18:30", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670749~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -964,7 +1015,7 @@ const MOVIES = [
     director: "Haruki Kadokawa", runtime: 106, country: "Japan", lang: "Japanese",
     tags: ["Family", "Adventure"],
     why: "A young girl befriends an infant T-rex after her paleontologist father nurtures a lair of lost dinosaur eggs.",
-    poster: "https://image.tmdb.org/t/p/w500/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg", art: ["#2a3550", "#e88b6a"],
+    poster: "https://image.tmdb.org/t/p/w500/f7EsJ9YCIslx2pf4AGOGe8GfqgJ.jpg", art: ["#101b2a", "#e0562a"],
     rating: 3.59, ratingCount: 1346,
     screenings: [
       { theatre: "fox", dates: ["2026-12-17"], time: "21:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=667553~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -976,7 +1027,7 @@ const MOVIES = [
     director: "Brad Bird", runtime: 111, country: "United States", lang: "English, French",
     tags: ["Animation", "Comedy", "Family"],
     why: "In one of Paris's finest restaurants, Remy, a determined young rat, dreams of becoming a renowned French chef. Torn between his family's wishes and his true calling, Remy and his pal Linguini set in motion a hilarious…",
-    poster: "https://image.tmdb.org/t/p/w500/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg", art: ["#40183a", "#f24d94"],
+    poster: "https://image.tmdb.org/t/p/w500/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg", art: ["#3a2a1a", "#f0a83c"],
     rating: 4.23, ratingCount: 4221776,
     screenings: [
       { theatre: "fox", dates: ["2026-12-09"], time: "18:45", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668120~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -987,7 +1038,7 @@ const MOVIES = [
     director: "David Fincher", runtime: 111, country: "United States", lang: "English",
     tags: ["Crime", "Drama", "Thriller"],
     why: "Trapped in their New York brownstone's panic room, a hidden chamber built as a sanctuary in the event of break-ins, newly divorced Meg Altman and her young daughter Sarah play a deadly game of cat-and-mouse with three…",
-    poster: "https://image.tmdb.org/t/p/w500/hANYbvfwxmkC9E4yY6YyJxYxlSJ.jpg", art: ["#24303a", "#9ab0c4"],
+    poster: "https://image.tmdb.org/t/p/w500/hANYbvfwxmkC9E4yY6YyJxYxlSJ.jpg", art: ["#2a3324", "#d4b26a"],
     rating: 3.54, ratingCount: 388631,
     screenings: [
       { theatre: "fox", dates: ["2026-12-18"], time: "21:30", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672486~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -999,7 +1050,7 @@ const MOVIES = [
     director: "Gabriela Osio Vanden, Jack Weisman", runtime: 89, country: "United States, Canada", lang: "English, Inuktitut",
     tags: ["Documentary"],
     why: "A polar bear is forced to navigate a human world of tourists, wildlife officers, and hunters as its ancient migration collides with modern life. When a sacred predator is branded a nuisance, it becomes unclear who tru…",
-    poster: "https://image.tmdb.org/t/p/w500/An1QdmHWNxX2V03kq3akOCid69r.jpg", art: ["#3a3218", "#d9c06a"],
+    poster: "https://image.tmdb.org/t/p/w500/An1QdmHWNxX2V03kq3akOCid69r.jpg", art: ["#2b3a2f", "#e0b34d"],
     rating: 3.71, ratingCount: 2851,
     screenings: [
       { theatre: "fox", dates: ["2026-12-13"], time: "12:45", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670743~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -1011,7 +1062,7 @@ const MOVIES = [
     director: "Andrei Zvyagintsev", runtime: 142, country: "France, Latvia", lang: "Russian",
     tags: ["Drama", "Crime", "Thriller"],
     why: "When Gleb, a successful company director, finds himself under siege from mounting corporate pressures, an increasingly unstable world, and the discovery of his wife's affair, the collapse of his carefully ordered life…",
-    poster: "https://image.tmdb.org/t/p/w500/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg", art: ["#101b2a", "#e0562a"],
+    poster: "https://image.tmdb.org/t/p/w500/bM37B5CuMWrPyGPpNsKzTGict4Q.jpg", art: ["#3a2b2b", "#c94f4f"],
     rating: 3.71, ratingCount: 35114,
     screenings: [
       { theatre: "fox", dates: ["2026-12-19"], time: "18:20", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672116~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -1024,7 +1075,7 @@ const MOVIES = [
     director: "Chris Columbus", runtime: 103, country: "United States", lang: "English, French",
     tags: ["Comedy", "Family"],
     why: "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no o…",
-    poster: "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg", art: ["#3a2a1a", "#f0a83c"],
+    poster: "https://image.tmdb.org/t/p/w500/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg", art: ["#1f2a44", "#f0f0f0"],
     rating: 3.87, ratingCount: 3178721,
     screenings: [
       { theatre: "fox", dates: ["2026-12-20"], time: "15:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=669715~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -1036,11 +1087,10 @@ const MOVIES = [
     director: "Beth de Araújo", runtime: 120, country: "United States", lang: "English",
     tags: ["Drama", "Crime"],
     why: "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a…",
-    poster: "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg", art: ["#2a3324", "#d4b26a"],
+    poster: "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg", art: ["#3a2440", "#4dd6c4"],
     rating: 4.05, ratingCount: 17240,
     screenings: [
       { theatre: "fox", dates: ["2026-12-11"], time: "15:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670726~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "fox", dates: ["2026-12-13"], time: "18:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670727~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
       { theatre: "fox", dates: ["2026-12-16"], time: "15:30", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670728~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
       { theatre: "fox", dates: ["2026-12-17"], time: "18:10", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670729~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
     ],
@@ -1050,10 +1100,21 @@ const MOVIES = [
     director: "Macon Blair", runtime: 102, country: "USA", lang: "English",
     tags: [],
     why: "80th Anniversary Screening! “The most well-loved of all Christmas movies.” – Chicago Tribune Beset with personal and professional problems, George Bailey finds his previously happy life falling apart around him on Christmas Eve. Seeing no way out, George considers suicide from the edge of a bridge ­ but Clarence, his guardian angel, intervenes and shows […]",
-    poster: "https://www.foxtheatre.ca/wp-content/uploads/2026/12/screen_shot_2026-11-18_at_3.16.23_pm_thumb.png", art: ["#2b3a2f", "#e0b34d"],
+    poster: "https://www.foxtheatre.ca/wp-content/uploads/2026/12/screen_shot_2026-11-18_at_3.16.23_pm_thumb.png", art: ["#123a3a", "#7fd4e0"],
     rating: null, ratingCount: null,
     screenings: [
       { theatre: "fox", dates: ["2026-12-12"], time: "13:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670751~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
+    ],
+  },
+  {
+    id: "ink", title: "INK", year: 2026,
+    director: "Danny Boyle", runtime: 116, country: "United Kingdom, United States", lang: "English",
+    tags: ["Drama", "History"],
+    why: "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+    poster: "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg", art: ["#2a3550", "#e88b6a"],
+    rating: 3.35, ratingCount: 10913,
+    screenings: [
+      { theatre: "fox", dates: ["2026-12-13"], time: "18:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=674092~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
     ],
   },
   {
@@ -1061,7 +1122,7 @@ const MOVIES = [
     director: "Andy Sidaris", runtime: 96, country: "United States", lang: "English",
     tags: ["Action", "Adventure"],
     why: "A Molokai-based civilian pilot and an undercover DEA agent intercept a delivery of diamonds intended for druglord Seth Romero. Seth, his henchmen, and other island undesirables launch a full-scale assault on the duo. …",
-    poster: "https://image.tmdb.org/t/p/w500/yZBHqhCZYAAihDBgMvQziITtLUO.jpg", art: ["#3a2b2b", "#c94f4f"],
+    poster: "https://image.tmdb.org/t/p/w500/yZBHqhCZYAAihDBgMvQziITtLUO.jpg", art: ["#40183a", "#f24d94"],
     rating: 3.08, ratingCount: 14438,
     screenings: [
       { theatre: "fox", dates: ["2026-12-12"], time: "22:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670740~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -1072,7 +1133,7 @@ const MOVIES = [
     director: "John McTiernan", runtime: 132, country: "United States", lang: "English, German",
     tags: ["Action", "Thriller"],
     why: "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only cha…",
-    poster: "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg", art: ["#1f2a44", "#f0f0f0"],
+    poster: "https://image.tmdb.org/t/p/w500/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg", art: ["#24303a", "#9ab0c4"],
     rating: 4.06, ratingCount: 1311385,
     screenings: [
       { theatre: "fox", dates: ["2026-12-19"], time: "21:30", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=665617~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -1084,7 +1145,7 @@ const MOVIES = [
     director: "Allen Baron", runtime: 77, country: "United States", lang: "English",
     tags: ["Crime", "Drama", "Thriller"],
     why: "A hired killer from Cleveland has a job to do on a second-string mob boss in New York. But a special girl from his past and a fat gun dealer with pet rats get in his way.",
-    poster: "https://image.tmdb.org/t/p/w500/53vcxT6Ptz5uR9T64IwIudZqcuK.jpg", art: ["#3a2440", "#4dd6c4"],
+    poster: "https://image.tmdb.org/t/p/w500/53vcxT6Ptz5uR9T64IwIudZqcuK.jpg", art: ["#3a3218", "#d9c06a"],
     rating: 3.81, ratingCount: 16300,
     screenings: [
       { theatre: "fox", dates: ["2026-12-10"], time: "19:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668309~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
@@ -1095,74 +1156,10 @@ const MOVIES = [
     director: "", runtime: null, country: "6,800", lang: "",
     tags: [],
     why: "Do you get excited when you uncover a treasure trove of VHS tapes at a garage sale? Do you have a collection of posters tucked away under your bed, just waiting for the perfect spot to put it up? Maybe you’re on the hunt for that perfect trinket, something special that you can hold and […]",
-    poster: "https://www.foxtheatre.ca/wp-content/uploads/2026/12/rushmore_tmdb-hsj6swahauz8wm96lhdtwqpxuvz_thumb.jpg", art: ["#123a3a", "#7fd4e0"],
+    poster: "https://www.foxtheatre.ca/wp-content/uploads/2026/12/rushmore_tmdb-hsj6swahauz8wm96lhdtwqpxuvz_thumb.jpg", art: ["#101b2a", "#e0562a"],
     rating: null, ratingCount: null,
     screenings: [
       { theatre: "fox", dates: ["2026-12-16"], time: "18:45", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670277~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-    ],
-  },
-  {
-    id: "wild-horse-nine", title: "Wild Horse Nine", year: 2026,
-    director: "Martin McDonagh", runtime: 117, country: "United Kingdom, United States", lang: "English, Spanish",
-    tags: ["Comedy", "Crime", "Thriller"],
-    why: "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with th…",
-    poster: "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg", art: ["#2a3550", "#e88b6a"],
-    rating: 4.14, ratingCount: 370047,
-    screenings: [
-      { theatre: "fox", dates: ["2026-12-18"], time: "18:40", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672121~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "fox", dates: ["2026-12-19"], time: "15:20", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672122~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "fox", dates: ["2026-12-20"], time: "17:40", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672123~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "fox", dates: ["2026-12-21"], time: "18:20", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672124~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "fox", dates: ["2026-12-22"], time: "15:15", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672125~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "fox", dates: ["2026-12-23"], time: "18:10", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672126~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-    ],
-  },
-  {
-    id: "tokyo-godfathers", title: "Tokyo Godfathers", year: 2003,
-    director: "Satoshi Kon", runtime: 92, country: "Japan", lang: "English, Japanese",
-    tags: ["Animation", "Drama", "Comedy"],
-    why: "On Christmas Eve, three homeless people living on the streets of Tokyo discover a newborn baby among the trash and set out to find its parents.",
-    poster: "https://image.tmdb.org/t/p/w500/sPC66btzQlzuRdPKiSDYZ5Hvxgc.jpg", art: ["#40183a", "#f24d94"],
-    rating: 4.26, ratingCount: 284628,
-    screenings: [
-      { theatre: "fox", dates: ["2026-12-20"], time: "20:40", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668299~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "fox", dates: ["2026-12-21"], time: "21:15", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=668300~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-    ],
-  },
-  {
-    id: "the-only-living-pickpocket-in-new-york", title: "The Only Living Pickpocket in New York", year: 2026,
-    director: "Noah Segan", runtime: 88, country: "United States", lang: "English",
-    tags: ["Crime", "Drama", "Thriller"],
-    why: "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggl…",
-    poster: "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg", art: ["#24303a", "#9ab0c4"],
-    rating: 3.45, ratingCount: 49675,
-    screenings: [
-      { theatre: "fox", dates: ["2026-12-18"], time: "16:15", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672113~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "fox", dates: ["2026-12-20"], time: "12:40", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672114~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "fox", dates: ["2026-12-21"], time: "16:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=672115~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-    ],
-  },
-  {
-    id: "the-nightmare-before-christmas", title: "The Nightmare Before Christmas", year: 1993,
-    director: "Henry Selick", runtime: 76, country: "United States", lang: "English",
-    tags: ["Fantasy", "Animation", "Family"],
-    why: "Tired of scaring humans every October 31 with the same old bag of tricks, Jack Skellington, the spindly Pumpkin King of Halloween Town, kidnaps Santa Claus and plans to deliver shrunken heads and other ghoulish gifts …",
-    poster: "https://image.tmdb.org/t/p/w500/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg", art: ["#3a3218", "#d9c06a"],
-    rating: 3.97, ratingCount: 2135282,
-    screenings: [
-      { theatre: "fox", dates: ["2026-12-12"], time: "16:00", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=670741~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-    ],
-  },
-  {
-    id: "the-muppet-christmas-carol", title: "The Muppet Christmas Carol", year: 1992,
-    director: "Brian Henson", runtime: 86, country: "United States", lang: "English",
-    tags: ["Music", "Comedy", "Family"],
-    why: "A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during nighttime visitations by the Ghosts of Christmas Past, Present and Future.",
-    poster: "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg", art: ["#101b2a", "#e0562a"],
-    rating: 4.05, ratingCount: 397111,
-    screenings: [
-      { theatre: "fox", dates: ["2026-12-19"], time: "12:30", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=669717~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
-      { theatre: "fox", dates: ["2026-12-22"], time: "12:45", format: "", url: "https://tickets.foxtheatre.ca/websales/pages/ticketsearchcriteria.aspx?evtinfo=669716~3cc021f8-1c84-4d3e-b58d-8be52cd73055&" },
     ],
   },
   {
@@ -1173,7 +1170,6 @@ const MOVIES = [
     poster: "https://image.tmdb.org/t/p/w500/kiPGcHX0YT49nrab76G0bqw3gHW.jpg", art: ["#3a2a1a", "#f0a83c"],
     rating: 3.14, ratingCount: 69732,
     screenings: [
-      { theatre: "paradise", dates: ["2026-12-07"], time: "20:30", format: "", url: "https://paradiseonbloor.com/purchase/742601/" },
       { theatre: "paradise", dates: ["2026-12-08"], time: "18:00", format: "", url: "https://paradiseonbloor.com/purchase/742603/" },
     ],
   },
@@ -1397,8 +1393,6 @@ const MOVIES = [
     poster: "https://image.tmdb.org/t/p/w500/jKBjeXM7iBBV9UkUcOXx3m7FSHY.jpg", art: ["#40183a", "#f24d94"],
     rating: 3.6, ratingCount: 557335,
     screenings: [
-      { theatre: "carlton", dates: ["2026-12-08"], time: "12:45", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=104481162&aud=6&ptime=12:45&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "15:55", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=104481162&aud=6&ptime=15:55&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "18:45", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=104481162&aud=6&ptime=18:45&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "21:40", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=104481162&aud=6&ptime=21:40&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-09"], time: "12:45", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=104481162&aud=6&ptime=12:45&ptype=G" },
@@ -1419,8 +1413,6 @@ const MOVIES = [
     poster: "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg", art: ["#24303a", "#9ab0c4"],
     rating: 3.05, ratingCount: 668,
     screenings: [
-      { theatre: "carlton", dates: ["2026-12-08"], time: "12:55", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=932025727&aud=3&ptime=12:55&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "15:55", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=932025727&aud=4&ptime=15:55&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "18:55", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=932025727&aud=3&ptime=18:55&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "21:50", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=932025727&aud=4&ptime=21:50&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-09"], time: "12:55", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=932025727&aud=3&ptime=12:55&ptype=G" },
@@ -1457,8 +1449,6 @@ const MOVIES = [
     poster: "https://image.tmdb.org/t/p/w500/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg", art: ["#101b2a", "#e0562a"],
     rating: 3.52, ratingCount: 1338872,
     screenings: [
-      { theatre: "carlton", dates: ["2026-12-08"], time: "12:45", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=241651655&aud=5&ptime=12:45&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "15:40", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=241651655&aud=5&ptime=15:40&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "18:40", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=241651655&aud=5&ptime=18:40&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "21:35", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=241651655&aud=5&ptime=21:35&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-09"], time: "12:45", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=241651655&aud=5&ptime=12:45&ptype=G" },
@@ -1485,31 +1475,13 @@ const MOVIES = [
     ],
   },
   {
-    id: "spider-man-brand-new-brand-new-day", title: "Spider-Man: \"Brand New\" Brand New Day", year: 2026,
-    director: "Destin Daniel Cretton", runtime: 145, country: "United States", lang: "English",
-    tags: ["Science Fiction", "Action", "Adventure"],
-    why: "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that…",
-    poster: "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg", art: ["#2a3324", "#d4b26a"],
-    rating: null, ratingCount: null,
-    screenings: [
-      { theatre: "carlton", dates: ["2026-12-08"], time: "12:30", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=60787202&aud=7&ptime=12:30&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "15:45", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=60787202&aud=7&ptime=15:45&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-09"], time: "12:30", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=60787202&aud=7&ptime=12:30&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-09"], time: "15:45", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=60787202&aud=7&ptime=15:45&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-10"], time: "12:30", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-10&film=60787202&aud=7&ptime=12:30&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-10"], time: "15:45", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-10&film=60787202&aud=7&ptime=15:45&ptype=G" },
-    ],
-  },
-  {
     id: "the-departed", title: "The Departed", year: 2006,
     director: "Martin Scorsese", runtime: 151, country: "Hong Kong SAR China, United States", lang: "English, Cantonese",
     tags: ["Drama", "Thriller", "Crime"],
     why: "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise. While an undercover cop curries favor with the mob kingpin, a c…",
-    poster: "https://image.tmdb.org/t/p/w500/nT97ifVT2J1yMQmeq20Qblg61T.jpg", art: ["#2b3a2f", "#e0b34d"],
+    poster: "https://image.tmdb.org/t/p/w500/nT97ifVT2J1yMQmeq20Qblg61T.jpg", art: ["#2a3324", "#d4b26a"],
     rating: 4.35, ratingCount: 1838118,
     screenings: [
-      { theatre: "carlton", dates: ["2026-12-08"], time: "12:40", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=960185941&aud=4&ptime=12:40&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "15:30", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=960185941&aud=3&ptime=15:30&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "18:30", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=960185941&aud=4&ptime=18:30&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "21:25", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=960185941&aud=3&ptime=21:25&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-09"], time: "12:40", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=960185941&aud=4&ptime=12:40&ptype=G" },
@@ -1527,11 +1499,9 @@ const MOVIES = [
     director: "Tommy Wirkola", runtime: 110, country: "United States", lang: "English, German",
     tags: ["Action", "Comedy"],
     why: "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening th…",
-    poster: "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg", art: ["#3a2b2b", "#c94f4f"],
+    poster: "https://image.tmdb.org/t/p/w500/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg", art: ["#2b3a2f", "#e0b34d"],
     rating: 2.83, ratingCount: 4277,
     screenings: [
-      { theatre: "carlton", dates: ["2026-12-08"], time: "13:00", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=126446399&aud=8&ptime=13:00&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "16:00", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=126446399&aud=8&ptime=16:00&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "19:00", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=126446399&aud=8&ptime=19:00&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "21:30", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=126446399&aud=8&ptime=21:30&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-09"], time: "13:00", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=126446399&aud=8&ptime=13:00&ptype=G" },
@@ -1549,11 +1519,9 @@ const MOVIES = [
     director: "Eleanor Wilson, Alex Huston Fischer", runtime: 105, country: "United Kingdom, United States", lang: "English",
     tags: ["Romance", "Fantasy", "Comedy"],
     why: "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wick…",
-    poster: "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg", art: ["#1f2a44", "#f0f0f0"],
+    poster: "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg", art: ["#3a2b2b", "#c94f4f"],
     rating: 3.65, ratingCount: 270433,
     screenings: [
-      { theatre: "carlton", dates: ["2026-12-08"], time: "13:10", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=887319969&aud=9&ptime=13:10&ptype=G" },
-      { theatre: "carlton", dates: ["2026-12-08"], time: "16:10", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=887319969&aud=1&ptime=16:10&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "18:55", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=887319969&aud=9&ptime=18:55&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-08"], time: "21:55", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-08&film=887319969&aud=1&ptime=21:55&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-09"], time: "13:10", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=887319969&aud=9&ptime=13:10&ptype=G" },
@@ -1564,6 +1532,20 @@ const MOVIES = [
       { theatre: "carlton", dates: ["2026-12-10"], time: "16:10", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-10&film=887319969&aud=1&ptime=16:10&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-10"], time: "18:55", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-10&film=887319969&aud=9&ptime=18:55&ptype=G" },
       { theatre: "carlton", dates: ["2026-12-10"], time: "21:55", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-10&film=887319969&aud=1&ptime=21:55&ptype=G" },
+    ],
+  },
+  {
+    id: "spider-man-brand-new-brand-new-day", title: "Spider-Man: \"Brand New\" Brand New Day", year: 2026,
+    director: "Destin Daniel Cretton", runtime: 145, country: "United States", lang: "English",
+    tags: ["Science Fiction", "Action", "Adventure"],
+    why: "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that…",
+    poster: "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg", art: ["#1f2a44", "#f0f0f0"],
+    rating: null, ratingCount: null,
+    screenings: [
+      { theatre: "carlton", dates: ["2026-12-09"], time: "12:30", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=60787202&aud=7&ptime=12:30&ptype=G" },
+      { theatre: "carlton", dates: ["2026-12-09"], time: "15:45", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-09&film=60787202&aud=7&ptime=15:45&ptype=G" },
+      { theatre: "carlton", dates: ["2026-12-10"], time: "12:30", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-10&film=60787202&aud=7&ptime=12:30&ptype=G" },
+      { theatre: "carlton", dates: ["2026-12-10"], time: "15:45", format: "", url: "https://omniwebticketing6.com/imaginecinemas/carlton?schdate=2026-12-10&film=60787202&aud=7&ptime=15:45&ptype=G" },
     ],
   },
   {
